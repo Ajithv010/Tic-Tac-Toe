@@ -49,23 +49,7 @@ Or use **Live Server** in VS Code for a better development experience.
 4. Click **Reset Game** to restart the current game.
 5. Click **New Game** after a winner is declared to play again.
 
-## 📸 Screenshot
 
-_Add a screenshot of your game here._
-
-Example:
-
-```
-images/tic-tac-toe.png
-```
-
-## 🌐 GitHub Repository
-
-https://github.com/Ajithv010/Tic-Tac-Toe
-
-## 👨‍💻 Author
-
-**Ajith V**
 
 - GitHub: https://github.com/Ajithv010
 
